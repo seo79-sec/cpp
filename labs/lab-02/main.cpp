@@ -138,6 +138,7 @@ void task4() {
     }
 }
 int main() {
+  setlocale(LC_ALL, "Russian");
     char cont = 'y';
     while (cont == 'y' || cont == 'Y') {
         int choice = 0;
